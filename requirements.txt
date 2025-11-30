@@ -1,0 +1,14 @@
+transformers
+datasets
+tokenizers
+torch
+tqdm
+pdfminer.six
+beautifulsoup4
+requests
+pandas
+numpy
+streamlit
+scikit-learn
+kaggle
+sentencepiece
